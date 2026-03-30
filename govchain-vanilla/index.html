@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GovChain - Blockchain Voting & Governance Platform</title>
+    <meta name="description" content="Secure blockchain-based voting system for organizations, DAOs, and governments by APEX Foundation">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-shield-alt"></i>
+                <div>
+                    <h1>GovChain</h1>
+                    <p>by APEX Feeds</p>
+                </div>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-primary" onclick="router.navigate('/login')">
+                    Sign In
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="app">
+        <div id="landing-page" class="page active">
+            <div class="redirect-notification" id="redirect-notification" style="display: none;">
+                <div class="card notification-card">
+                    <p>Redirecting to login in <span id="countdown">3</span> seconds...</p>
+                </div>
+            </div>
+
+            <section class="hero">
+                <div class="container">
+                    <div class="badge">Redefining Governance Globally</div>
+                    <h1 class="hero-title">Blockchain Voting & Governance Platform</h1>
+                    <p class="hero-subtitle">
+                        Eliminate election fraud, reduce voting costs, and increase transparency with our secure 
+                        blockchain-based voting system for organizations of all sizes.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-lg" onclick="router.navigate('/login')">
+                            Start Voting Now
+                        </button>
+                        <button class="btn btn-outline btn-lg">
+                            Watch Demo
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Why Choose GovChain?</h2>
+                        <p>Our platform combines cutting-edge blockchain technology with intuitive design to deliver the most secure and transparent voting experience.</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <i class="fas fa-shield-alt feature-icon"></i>
+                            <h3>Blockchain Security</h3>
+                            <p>Immutable voting records with cryptographic verification ensure complete transparency and prevent tampering.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-vote-yea feature-icon"></i>
+                            <h3>Multi-Entity Support</h3>
+                            <p>Support for corporations, universities, DAOs, governments, and community organizations.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-users feature-icon"></i>
+                            <h3>Scalable Governance</h3>
+                            <p>From small team decisions to large-scale elections, our platform scales to meet your needs.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-chart-line feature-icon"></i>
+                            <h3>Real-time Results</h3>
+                            <p>Live vote tracking and instant result compilation with detailed analytics and reporting.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-check-circle feature-icon"></i>
+                            <h3>Audit Trail</h3>
+                            <p>Complete transparency with verifiable audit trails for all voting activities and governance decisions.</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-globe feature-icon"></i>
+                            <h3>Global Access</h3>
+                            <p>Secure remote voting capabilities enabling participation from anywhere in the world.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="use-cases">
+                <div class="container">
+                    <div class="section-header">
+                        <h2>Built for Every Organization</h2>
+                        <p>From small teams to large institutions, GovChain adapts to your governance needs.</p>
+                    </div>
+                    <div class="use-cases-grid">
+                        <div class="use-case-card">
+                            <h3>Corporations</h3>
+                            <p>Board elections, shareholder voting, policy decisions</p>
+                        </div>
+                        <div class="use-case-card">
+                            <h3>Universities</h3>
+                            <p>Student government, faculty decisions, budget allocation</p>
+                        </div>
+                        <div class="use-case-card">
+                            <h3>DAOs</h3>
+                            <p>Proposal voting, treasury management, protocol upgrades</p>
+                        </div>
+                        <div class="use-case-card">
+                            <h3>Government</h3>
+                            <p>Local elections, referendum, community initiatives</p>
+                        </div>
+                        <div class="use-case-card">
+                            <h3>Communities</h3>
+                            <p>HOA decisions, club elections, resource allocation</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta">
+                <div class="container">
+                    <div class="cta-card">
+                        <h2>Ready to Transform Your Governance?</h2>
+                        <p>Join organizations worldwide who trust GovChain for secure, transparent, and efficient voting.</p>
+                        <div class="cta-actions">
+                            <button class="btn btn-secondary btn-lg" onclick="router.navigate('/login')">
+                                Get Started Free
+                            </button>
+                            <button class="btn btn-outline-white btn-lg">
+                                Schedule Demo
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <div class="container">
+                    <div class="footer-content">
+                        <div class="footer-brand">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <span>GovChain</span>
+                                <p>by APEX Foundation</p>
+                            </div>
+                        </div>
+                        <div class="footer-text">
+                            <p>&copy; 2024 APEX Foundation. Redefining governance globally.</p>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+
+        <div id="login-page" class="page">->
+        </div>
+
+        <div id="dashboard-page" class="page">
+        </div>
+
+        <div id="create-vote-page" class="page">
+
+        </div>
+    </div>
+
+    <div id="loading" class="loading-overlay" style="display: none;">
+        <div class="spinner"></div>
+        <p>Loading...</p>
+    </div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/blockchain.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

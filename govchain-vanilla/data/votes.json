@@ -1,0 +1,100 @@
+{
+  "votes": [
+    {
+      "id": "vote_1",
+      "title": "Board Member Election 2024",
+      "description": "Annual election for board of directors positions. Please vote for up to 3 candidates who you believe will best represent shareholder interests.",
+      "creator": "admin",
+      "organizationType": "corporation",
+      "startDate": "2024-10-01T09:00:00.000Z",
+      "endDate": "2024-12-31T17:00:00.000Z",
+      "status": "active",
+      "isPublic": true,
+      "requiredQuorum": 100,
+      "totalVotes": 45,
+      "blockchainHash": "0x1a2b3c4d5e6f7890abcdef1234567890",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "John Anderson - CEO Experience",
+          "votes": 28,
+          "percentage": 62.2
+        },
+        {
+          "id": "option_2",
+          "text": "Sarah Williams - Financial Expert",
+          "votes": 12,
+          "percentage": 26.7
+        },
+        {
+          "id": "option_3",
+          "text": "Michael Brown - Technology Leader",
+          "votes": 5,
+          "percentage": 11.1
+        }
+      ]
+    },
+    {
+      "id": "vote_2",
+      "title": "Protocol Upgrade Proposal",
+      "description": "Vote on the proposed protocol upgrade to improve transaction throughput and reduce gas fees. This upgrade requires 67% approval to pass.",
+      "creator": "dao_member",
+      "organizationType": "dao",
+      "startDate": "2024-09-15T00:00:00.000Z",
+      "endDate": "2024-11-15T23:59:59.000Z",
+      "status": "active",
+      "isPublic": true,
+      "requiredQuorum": 1000,
+      "totalVotes": 1250,
+      "blockchainHash": "0x9876543210fedcba0987654321abcdef",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Approve Upgrade",
+          "votes": 875,
+          "percentage": 70.0
+        },
+        {
+          "id": "option_2",
+          "text": "Reject Upgrade",
+          "votes": 375,
+          "percentage": 30.0
+        }
+      ]
+    },
+    {
+      "id": "vote_3",
+      "title": "Student Government President",
+      "description": "Election for Student Government President for the 2024-2025 academic year. Candidates have presented their platforms during the debate last week.",
+      "creator": "creator1",
+      "organizationType": "university",
+      "startDate": "2024-08-01T08:00:00.000Z",
+      "endDate": "2024-08-15T20:00:00.000Z",
+      "status": "completed",
+      "isPublic": true,
+      "requiredQuorum": 200,
+      "totalVotes": 456,
+      "blockchainHash": "0xabcdef1234567890fedcba0987654321",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Emma Davis - Reform Advocate",
+          "votes": 198,
+          "percentage": 43.4
+        },
+        {
+          "id": "option_2",
+          "text": "James Wilson - Experience Leader",
+          "votes": 156,
+          "percentage": 34.2
+        },
+        {
+          "id": "option_3",
+          "text": "Maria Garcia - Innovation Focus",
+          "votes": 102,
+          "percentage": 22.4
+        }
+      ]
+    }
+  ]
+}

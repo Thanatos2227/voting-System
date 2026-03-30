@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@govchain.org",
+      "role": "admin",
+      "organizationType": "corporation",
+      "fullName": "System Administrator",
+      "department": "IT Administration",
+      "joinDate": "2024-01-01",
+      "lastLogin": null
+    },
+    {
+      "id": "2",
+      "username": "creator1",
+      "password": "creator123",
+      "email": "creator@techcorp.com",
+      "role": "creator",
+      "organizationType": "corporation",
+      "fullName": "Alice Johnson",
+      "department": "Corporate Governance",
+      "joinDate": "2024-02-15",
+      "lastLogin": null
+    },
+    {
+      "id": "3",
+      "username": "voter1",
+      "password": "voter123",
+      "email": "voter1@techcorp.com",
+      "role": "voter",
+      "organizationType": "corporation",
+      "fullName": "Bob Smith",
+      "department": "Engineering",
+      "joinDate": "2024-03-01",
+      "lastLogin": null
+    },
+    {
+      "id": "4",
+      "username": "dao_member",
+      "password": "dao123",
+      "email": "member@defiprotocol.dao",
+      "role": "creator",
+      "organizationType": "dao",
+      "fullName": "Charlie Chen",
+      "department": "Protocol Development",
+      "joinDate": "2024-01-20",
+      "lastLogin": null
+    },
+    {
+      "id": "5",
+      "username": "gov_official",
+      "password": "gov123",
+      "email": "official@citycouncil.gov",
+      "role": "creator",
+      "organizationType": "government",
+      "fullName": "Diana Rodriguez",
+      "department": "Public Administration",
+      "joinDate": "2024-02-01",
+      "lastLogin": null
+    }
+  ]
+}
